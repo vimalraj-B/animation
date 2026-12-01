@@ -1,4 +1,4 @@
-<img width="1800" height="1015" alt="Screenshot 2026-12-01 214732" src="https://github.com/user-attachments/assets/ce78e08b-8936-4d75-8096-f0a417908ebe" /># Ex.No: 6 - Develop a application to add animations to ImageView,Move,blink,fade,clockwise,zoom,slide operations are perform in android studio.
+# Ex.No: 6 - Develop a application to add animations to ImageView,Move,blink,fade,clockwise,zoom,slide operations are perform in android studio.
 ### Developed By : VIMALRAJ B
 ### Register Number : 212224230304
 
